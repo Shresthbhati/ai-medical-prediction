@@ -1,0 +1,13 @@
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\App.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\controllers\DashboardController.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\controllers\LoginController.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\controllers\PatientFormController.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\controllers\PredictionsController.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\dao\MongoConnection.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\dao\PatientRepository.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\dao\UserRepository.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\model\Patient.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\model\User.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\security\Passwords.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\service\AuthService.java
+C:\Users\shres\OneDrive\Desktop\codes\ai-medical-prediction\src\main\java\com\medpred\service\PredictionService.java

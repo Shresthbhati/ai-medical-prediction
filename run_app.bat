@@ -1,0 +1,3 @@
+@echo off
+echo Running the application...
+mvn org.openjfx:javafx-maven-plugin:run
